@@ -55,6 +55,12 @@
 
     //////////////////////
 
+    //Bundle//////////////
+
+    <string name="bu_listViewCurrentNumberRoad">listViewCurrentNumberRoad</string>
+
+    //////////////////////
+
 
     <string name="dic_logout">Wyloguj</string>
 

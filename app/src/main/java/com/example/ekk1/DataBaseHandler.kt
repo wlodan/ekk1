@@ -253,7 +253,7 @@ println("D.W. instert to sqlite")
         val db = this.readableDatabase
         println("stest1")
 
-        val query = "SELECT number FROM 'Traces'"
+        val query = "SELECT number, foreign_id_1 FROM 'Traces'"
         val result = db.rawQuery(query,null)
         /*result.moveToFirst()
         result.moveToNext()

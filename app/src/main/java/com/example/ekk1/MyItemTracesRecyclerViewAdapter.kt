@@ -33,6 +33,7 @@ class MyItemTracesRecyclerViewAdapter(
         val item = values[position]
         holder.idView.text = item.id
         holder.contentView.text = item.content
+
     }
 
     override fun getItemCount(): Int = values.size

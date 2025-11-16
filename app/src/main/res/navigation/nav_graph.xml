@@ -50,10 +50,26 @@
         android:id="@+id/listFragment"
         android:name="com.example.ekk1.ListFragment"
         android:label="fragment_list"
-        tools:layout="@layout/fragment_list" />
+        tools:layout="@layout/fragment_list" >
+        <action
+            android:id="@+id/action_listFragment_to_panelFragment"
+            app:destination="@id/panelFragment" />
+        <action
+            android:id="@+id/action_listFragment_to_roadCardFragment"
+            app:destination="@id/roadCardFragment" />
+    </fragment>
     <fragment
         android:id="@+id/blankFragment"
         android:name="com.example.ekk1.BlankFragment"
         android:label="fragment_blank"
         tools:layout="@layout/fragment_blank" />
+    <fragment
+        android:id="@+id/roadCardFragment"
+        android:name="com.example.ekk1.RoadCardFragment"
+        android:label="fragment_road_card"
+        tools:layout="@layout/fragment_road_card" >
+        <action
+            android:id="@+id/action_roadCardFragment_to_listFragment"
+            app:destination="@id/listFragment" />
+    </fragment>
 </navigation>
